@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Sri Saravana Sabarish 👋
 
-<!--
-**SriSaravanaSabarish/SriSaravanaSabarish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at Chennai Institute of Technology, building a strong foundation in C++ and Data Structures & Algorithms. I enjoy understanding how things work by building them from scratch.
 
-Here are some ideas to get you started:
+**Currently working with:** C++ · Python · SQL · DSA
+**Career goal:** Data Scientist
+**Problem solving:** 300+ LeetCode problems solved
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [c-record-sem1](https://github.com/SriSaravanaSabarish/c-record-sem1): 
+- [Python-record-sem1](https://github.com/SriSaravanaSabarish/Python-record-sem1): 
+
+## Beyond code
+I play badminton and cricket, which have taught me teamwork, discipline, and consistency. I also enjoy music and spending time in nature.
